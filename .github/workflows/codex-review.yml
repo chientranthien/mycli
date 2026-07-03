@@ -35,7 +35,7 @@ jobs:
 
       - name: Run Codex review
         id: run_codex
-        uses: openai/codex-action@e0fdf01220eb9a88167c4898839d273e3f2609d1 # v1.8
+        uses: openai/codex-action@6b771854be52d8637d060e4b15120b9d746282ab # v1.10
         env:
           # Use env variables to handle untrusted metadata safely
           PR_TITLE: ${{ github.event.pull_request.title }}
